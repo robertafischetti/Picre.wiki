@@ -11,7 +11,7 @@ Specifically, every time you click on the _Generate Playblast_ button, the tool:
 ***
 
 ***
-
+The __Playblast Reviewer__ allows artists to select playblast versions from multiple shots and sequences and combine them into a single review movie.
 ***
 
 **2. How to install it and show it on the Maya shelf**
