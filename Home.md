@@ -1,6 +1,7 @@
 # Welcome to the Picre wiki!
 
-**Picre** is a **Playblasts In-Context REviewer** (in development) designed to help Maya animators communicate with supervisors. It is a small, artist-facing tool that makes reviewing shots in context faster, without needing to publish to Flow first. It has two components: a Playblast Manager and a Playblasts Reviewer.
+**Picre** is a **Playblasts In-Context REviewer** designed to help Maya animators communicate with supervisors. It is a small, artist-facing tool that makes reviewing shots in context faster, without publishing to Flow first. 
+It has two components: a _Playblast Manager_ and a _Playblasts Reviewer_.
 
 **Playblast Manager**
 
