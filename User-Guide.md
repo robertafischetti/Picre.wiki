@@ -6,6 +6,8 @@ Playblast Reviewer — allows artists to select playblast versions from multiple
 
 Both tools work with the current Maya project, so there is no need to manually enter the project path.
 
+[![Watch the video](https://youtube.com)](https://youtu.be/PWJcYteMVVs)
+
 ***
 The **_Playblast Manager_** captures the project folder and the scene settings; it also allows you to specify the artist name, the sequence and shot sub-folders, and the burn-in overlays you want to add.
 
