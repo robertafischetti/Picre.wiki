@@ -1,5 +1,11 @@
 Picre appears as a Shelf Tab with two buttons: **Playblast Manager** and **Playblast Reviewer**.
 
+The Playblast Manager and Playblast Reviewer are Maya tools designed to simplify the playblast workflow.
+Playblast Manager — creates and exports playblasts from Maya using the project's naming and folder conventions.
+Playblast Reviewer — allows artists to select playblast versions from multiple shots and sequences and combine them into a single review movie.
+
+Both tools work with the current Maya project, so there is no need to manually enter the project path.
+
 ***
 The **_Playblast Manager_** captures the project folder and the scene settings; it also allows you to specify the artist name, the sequence and shot sub-folders, and the burn-in overlays you want to add.
 
