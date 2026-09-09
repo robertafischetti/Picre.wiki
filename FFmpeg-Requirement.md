@@ -55,9 +55,7 @@ to the PATH environment variable.
 
 After modifying the PATH, **restart Maya** so that Maya receives the updated environment.
 
-#### Verify the installation
-
-Open Command Prompt and run:
+To verify the installation, open Command Prompt and run:
 
 ```bash
 ffmpeg -version
