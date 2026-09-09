@@ -6,7 +6,7 @@ Both tools work with the current Maya project, so there is no need to manually e
 Here's a demo video to understand how Picre works in Maya: [![Watch the video](https://youtube.com)](https://youtu.be/PWJcYteMVVs)
 
 ***
-**1. Playblast Manager**
+## **1. Playblast Manager**
 
 The Playblast Manager provides a simple interface for creating playblasts from Maya.
 Instead of manually configuring the playblast settings and output location each time, the tool handles the process using the project's predefined structure and naming conventions.
@@ -40,7 +40,7 @@ movies/
 ```
 The version number is automatically incremented when creating new playblasts.
 ***
-**2. Playblast Reviewer**
+## **2. Playblast Reviewer**
 
 The Playblast Reviewer allows you to create a context review from existing playblasts.
 Instead of opening each playblast individually, you can select multiple shots and versions and generate one movie containing all the selected playblasts in sequence.
@@ -94,11 +94,11 @@ movies/
 The tool automatically determines the next available version.
 ***
 
-**Installation**
+## **Installation**
 
 The PICRE tools are distributed as a Python package and include an installer that automatically creates the required Maya shelf and installs the_**Playblast Manager**_ and _**Playblast Reviewer**_.
 
-**1. Copy the picre package**
+### **1. Copy the picre package**
 
 First, copy the entire picre package into Maya's scripts directory.
 The package should be placed inside the Maya version-specific scripts folder:
@@ -115,9 +115,9 @@ scripts/
     └── ui/
         └── ...
 ```
-_Important: _Copy the entire picre folder. Do not copy only individual files from the package.
+**Important: Copy the entire picre folder. Do not copy only individual files from the package.**
 
-**2. Run the installer**
+### **2. Run the installer**
 
 Open Maya and open the Script Editor.
 Switch to the Python tab and run:
@@ -135,4 +135,3 @@ The three installer functions perform the following tasks:
 * install_reviewer() - Installs the Playblast Reviewer shelf button/tool.
 
 After running the installer, the PICRE shelf should appear in Maya, and you can launch the tools directly from it.
-***
