@@ -95,9 +95,12 @@ The tool automatically determines the next available version.
 ***
 
 **Installation**
+
 The PICRE tools are distributed as a Python package and include an installer that automatically creates the required Maya shelf and installs the_**Playblast Manager**_ and _**Playblast Reviewer**_.
 
-1. First, copy the entire picre package into Maya's scripts directory.
+**1. Copy the picre package**
+
+First, copy the entire picre package into Maya's scripts directory.
 The package should be placed inside the Maya version-specific scripts folder:
 * Windows: C:\Users\<you>\Documents\maya\scripts\
 * Mac: ~/Library/Preferences/Autodesk/maya/<your_maya_version>/scripts/
@@ -132,3 +135,4 @@ The three installer functions perform the following tasks:
 * install_reviewer() - Installs the Playblast Reviewer shelf button/tool.
 
 After running the installer, the PICRE shelf should appear in Maya, and you can launch the tools directly from it.
+***
