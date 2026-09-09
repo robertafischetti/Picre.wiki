@@ -20,17 +20,17 @@ may be displayed.
 
 ---
 
-### Installing FFmpeg
+## Installing FFmpeg
 
 The installation process depends on the operating system.
 
 The official FFmpeg website provides download links for _Windows_ builds, _macOS_ builds and _Linux_ packages:
 
-[[FFmpeg Downloads](https://ffmpeg.org/download.html?utm_source=chatgpt.com)](https://ffmpeg.org/download.html?utm_source=chatgpt.com)
+[FFmpeg Downloads](https://ffmpeg.org/download.html)
 
 ***
 
-#### Windows
+### Windows
 
 Download a Windows build of FFmpeg and extract it to a suitable location.
 
@@ -55,7 +55,7 @@ to the PATH environment variable.
 
 After modifying the PATH, **restart Maya** so that Maya receives the updated environment.
 
-##### Verify the installation
+#### Verify the installation
 
 Open Command Prompt and run:
 
@@ -75,7 +75,7 @@ If everything is configured correctly, this should print the path to `ffmpeg.exe
 
 ---
 
-#### macOS
+### macOS
 
 You can install FFmpeg on macOS in several ways.
 
@@ -98,7 +98,7 @@ You can also check where the executable is located:
 which ffmpeg
 ```
 
-For example, on Apple Silicon Macs it may be located at:
+For example, on Apple Silicon Macs, it may be located at:
 
 ```text
 /opt/homebrew/bin/ffmpeg
@@ -110,11 +110,11 @@ On Intel Macs, it may instead be located under:
 /usr/local/bin/ffmpeg
 ```
 
-##### Important: Maya must be able to find FFmpeg
+##### Important: Maya must be able to find FFmpeg!
 
-It is possible for FFmpeg to work in Terminal but not be available inside Maya.
+FFmpeg may work in Terminal but not be available inside Maya.
 
-This can happen because Maya may have been launched with a different environment, particularly when Maya is launched from the GUI rather than from a terminal.
+This can happen because Maya may have launched with a different environment, especially when you launch it from the GUI rather than from a terminal.
 
 Verify the PATH from Maya itself:
 
@@ -146,7 +146,7 @@ In this situation, make sure the directory containing `ffmpeg` is included in Ma
 
 ---
 
-#### Linux
+### Linux
 
 FFmpeg is available through the package manager of most Linux distributions.
 
@@ -220,7 +220,7 @@ None
 
 Maya cannot find FFmpeg.
 
-PICRE will therefore not be able to use FFmpeg until its PATH is correctly configured.
+PICRE therefore cannot use FFmpeg until its PATH is correctly configured.
 
 ---
 
