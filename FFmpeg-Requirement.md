@@ -109,8 +109,7 @@ On Intel Macs, it may instead be located under:
 ```text
 /usr/local/bin/ffmpeg
 ```
-
-##### Important: Maya must be able to find FFmpeg!
+**Important: Maya must be able to find FFmpeg!**
 
 FFmpeg may work in Terminal but not be available inside Maya.
 
